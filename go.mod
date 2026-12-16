@@ -10,5 +10,5 @@ require (
 
 require (
 	github.com/stretchr/testify v1.7.0 // indirect
-	golang.org/x/sys v0.29.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
