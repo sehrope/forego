@@ -1,6 +1,6 @@
 module github.com/ddollar/forego
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/daviddengcn/go-colortext v1.0.0
